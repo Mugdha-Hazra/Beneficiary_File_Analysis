@@ -1,4 +1,3 @@
-# heeyy wassup!
 # Audit Analysis App
 
 An offline desktop GUI built with Python and `tkinter` to audit beneficiary or registration datasets (`.xlsx`, `.xlsm`, `.csv`, `.tsv`, `.txt`), flag data-quality issues, suggest cleaned beneficiary names, and export multi-sheet Excel reports or filtered CSV lists.
