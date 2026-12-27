@@ -35,9 +35,7 @@ An offline desktop GUI built with Python and `tkinter` to audit beneficiary or r
 some glimpses
 
 <img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/65b32f2e-8d2c-42ac-a575-ce3d4bdcbab7" />
-
-<img width="955" height="599" alt="image" src="https://github.com/user-attachments/assets/8fe46709-8763-4f8b-94aa-cb7bcbcdcb5c" />
-
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/f9b3fb74-cf3e-4498-8a1a-beb3f315a221" />
 ```bash
 python -m pip install openpyxl
 
